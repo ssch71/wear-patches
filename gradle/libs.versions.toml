@@ -21,4 +21,4 @@ gson = { module = "com.google.code.gson:gson", version.ref = "gson" }
 morphe-patcher = { module = "app.morphe:morphe-patcher", version.ref = "morphe-patcher" }
 
 [plugins]
-kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version = "2.4.21" }
+kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version = "2.5.0" }
